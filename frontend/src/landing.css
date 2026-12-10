@@ -1,0 +1,90 @@
+.landingScreen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f7fb;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.landingCard {
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  padding: 48px 40px;
+  width: 380px;
+  max-width: 90vw;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+}
+
+.landingLogo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+
+.landingLogoIcon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #2563eb;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.landingLogo h2 {
+  margin: 0;
+  font-size: 17px;
+  color: #172033;
+}
+
+.landingLogo span {
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.landingSubtitle {
+  color: #64748b;
+  font-size: 13px;
+  margin: 18px 0 30px;
+  line-height: 1.6;
+}
+
+.landingButtons {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.landingButton {
+  border: 0;
+  border-radius: 8px;
+  padding: 14px 18px;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  color: white;
+}
+
+.landingBankButton {
+  background: #2563eb;
+}
+
+.landingBankButton:hover {
+  background: #1d4ed8;
+}
+
+.landingCustomerButton {
+  background: #172033;
+}
+
+.landingCustomerButton:hover {
+  background: #0b1120;
+}

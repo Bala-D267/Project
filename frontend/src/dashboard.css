@@ -1,0 +1,340 @@
+/* Undo the Vite starter template's centered 1126px #root so the
+   dashboard can use the full window width. */
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  border-inline: none;
+  text-align: left;
+}
+
+/* Sidebar links (NavLink renders <a>, .menu was styled for <button>) */
+a.menu {
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+.topbarActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logoutButton {
+  border: 1px solid #fecaca;
+  background: #fef2f2;
+  color: #b91c1c;
+  border-radius: 8px;
+  padding: 11px 15px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.logoutButton:hover {
+  background: #fee2e2;
+}
+
+.backLink {
+  border: 0;
+  background: transparent;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 13px;
+  padding: 0;
+  margin-bottom: 18px;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}
+
+.secondaryButton {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.secondaryButton:hover {
+  background: #cbd5e1;
+}
+
+.tableWrap {
+  margin-top: 22px;
+  overflow-x: auto;
+}
+
+.dataTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 12px;
+}
+
+.dataTable th {
+  text-align: left;
+  padding: 11px 12px;
+  color: #64748b;
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  border-bottom: 1px solid #e5e7eb;
+  background: #f8fafc;
+}
+
+.dataTable td {
+  padding: 12px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.clickableRow {
+  cursor: pointer;
+}
+
+.clickableRow:hover {
+  background: #f8fafc;
+}
+
+.statusBadge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 10px;
+  font-weight: bold;
+}
+
+.statusGood {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.statusWarn {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.statusMuted {
+  background: #e2e8f0;
+  color: #64748b;
+}
+
+.pager {
+  margin-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  color: #64748b;
+}
+
+.pager .primary {
+  padding: 8px 14px;
+}
+
+/* ---------- KYC Verification module ---------- */
+
+.statusBad {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.tabs {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 22px;
+}
+
+.tab {
+  border: 1px solid #dbe1ea;
+  background: white;
+  color: #475569;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.tab:hover {
+  background: #f1f5f9;
+}
+
+.tab.active {
+  background: #2563eb;
+  border-color: #2563eb;
+  color: white;
+}
+
+.successNote {
+  margin-bottom: 18px;
+  padding: 12px 16px;
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #15803d;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+.linkButton {
+  border: 0;
+  background: transparent;
+  color: #2563eb;
+  cursor: pointer;
+  font-size: 11px;
+  margin-left: 8px;
+  padding: 0;
+}
+
+.linkButton:hover {
+  text-decoration: underline;
+}
+
+.decisionBar {
+  padding: 22px;
+}
+
+.decisionButtons {
+  display: flex;
+  gap: 12px;
+}
+
+.approveButton {
+  background: #16a34a;
+}
+
+.approveButton:hover {
+  background: #15803d;
+}
+
+.dangerButton {
+  background: #dc2626;
+}
+
+.dangerButton:hover {
+  background: #b91c1c;
+}
+
+.decisionHint {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.rejectBox label {
+  display: block;
+  font-size: 11px;
+  color: #64748b;
+  margin-bottom: 7px;
+  text-transform: uppercase;
+  letter-spacing: .5px;
+}
+
+.rejectBox textarea {
+  width: 100%;
+  border: 1px solid #d7dde7;
+  border-radius: 7px;
+  padding: 12px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  margin-bottom: 14px;
+  resize: vertical;
+}
+
+.rejectBox textarea:focus {
+  border-color: #2563eb;
+}
+
+.historyList {
+  padding: 8px 22px 18px;
+}
+
+.historyItem {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 14px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.historyItem:last-child {
+  border-bottom: 0;
+}
+
+.historyItem strong {
+  font-size: 12px;
+}
+
+.historyItem p {
+  margin: 5px 0 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* ---------- Blockchain Identity module ---------- */
+
+.warnNote {
+  margin-top: 18px;
+  padding: 16px 20px;
+  background: #fffbeb;
+  border: 1px solid #fde68a;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.warnNote strong {
+  font-size: 13px;
+  color: #92400e;
+}
+
+.warnNote p {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: #78350f;
+  line-height: 1.6;
+}
+
+.infoNote {
+  margin-top: 16px;
+  padding: 12px 16px;
+  background: #eff6ff;
+  border: 1px solid #bfdbfe;
+  color: #1d4ed8;
+  border-radius: 8px;
+  font-size: 13px;
+}
+
+/* ---------- Force the light dashboard theme ----------
+   The Vite starter's index.css switches heading/input colours when the
+   OS is in dark mode, which made headings near-invisible and inputs
+   dark on our light pages. Pin the light theme here. */
+
+:root {
+  color-scheme: light;
+  --text: #6b6375;
+  --text-h: #08060d;
+  --bg: #fff;
+}
+
+.sidebar h2,
+.hero h2 {
+  color: white;
+}
+
+/* ---------- Audit / filters ---------- */
+
+.selectInput {
+  width: 100%;
+  border: 1px solid #d7dde7;
+  border-radius: 7px;
+  padding: 12px;
+  outline: none;
+  font-family: inherit;
+  font-size: 13px;
+  background: white;
+  color: #172033;
+}
+
+.selectInput:focus {
+  border-color: #2563eb;
+}
